@@ -10,4 +10,4 @@ This folder contains my SQL data analysis projects.
 - JOIN Operations
 - Aggregate Functions
 - GROUP BY
-- Data Analysis
+- Data Analysis.
