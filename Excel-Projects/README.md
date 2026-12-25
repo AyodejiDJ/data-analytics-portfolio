@@ -9,4 +9,4 @@ This folder contains my data analysis projects using Microsoft Excel.
 - VLOOKUP
 - SUMIF
 - Data Visualization
-- Dashboard Creation
+- Dashboard Creation.
